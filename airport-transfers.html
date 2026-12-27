@@ -13,8 +13,8 @@
   <meta property="og:url" content="https://strut2.com/airport-transfers.html">
   <meta property="og:image" content="https://strut2.com/assets/chauffeur-service.jpg">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="stylesheet" href="styles.css?v=13">
-  <script defer src="script.js?v=8"></script>
+  <link rel="stylesheet" href="styles.css?v=14">
+  <script defer src="script.js?v=9"></script>
   <noscript><style>@media(max-width:980px){.site-header{position:relative}.nav-wrap{flex-wrap:wrap}.site-nav{position:static;visibility:visible;opacity:1;pointer-events:auto;transform:none;width:100%;max-height:none}.nav-toggle{display:none}}</style></noscript>
   <link rel="stylesheet" href="analytics.css?v=1">
   <script defer src="analytics.js?v=1"></script>
@@ -60,48 +60,76 @@
     </div>
   </header>
 <main id="main">
-  <section class="section section-dark service-intro">
+  <section class="section-dark ap-hero">
+    <div class="container ap-hero-in">
+      <div>
+        <p class="eyebrow">STRUT2 · Airport transfers</p>
+        <h1>Your flight has a plan. Now your ride does too.</h1>
+        <p class="hero-copy">A private car and chauffeur to or from the airport, across Massachusetts and New England.</p>
+        <p class="ap-soon">Need a ride soon? <a href="tel:+12129617894">Call</a> or <a href="sms:+12129617894">text</a> (212) 961-7894.</p>
+      </div>
+      <form class="ap-plan" data-airport-plan action="https://book.strut2.com/book" method="get">
+        <h2>Plan my airport trip</h2>
+        <input type="hidden" name="for" value="airport">
+        <fieldset class="ap-dir"><legend class="sr">Direction</legend>
+          <label><input type="radio" name="dir" value="to" checked><span>To the airport</span></label>
+          <label><input type="radio" name="dir" value="from"><span>From the airport</span></label>
+        </fieldset>
+        <label>Airport<select name="airport"><optgroup label="Airline flights"><option value="BOS">Boston Logan (BOS)</option><option value="PVD">T. F. Green (PVD)</option><option value="MHT">Manchester-Boston Regional (MHT)</option><option value="ORH">Worcester Regional (ORH)</option><option value="BDL">Bradley International (BDL)</option><option value="PSM">Portsmouth at Pease (PSM)</option><option value="PWM">Portland Jetport (PWM)</option><option value="HYA">Cape Cod Gateway (HYA)</option></optgroup><optgroup label="Private aviation"><option value="private-BOS">Boston Logan (BOS)</option><option value="private-BED">Hanscom Field (BED)</option><option value="private-OWD">Norwood Memorial (OWD)</option><option value="private-BVY">Beverly Regional (BVY)</option><option value="private-LWM">Lawrence Municipal (LWM)</option><option value="private-PYM">Plymouth Municipal (PYM)</option><option value="private-EWB">New Bedford Regional (EWB)</option></optgroup><option value="">Another airport</option></select></label>
+        <div class="ap-two">
+          <label>Date<input type="date" name="date"></label>
+          <label>Passengers<input type="number" name="passengers" min="1" max="60" inputmode="numeric" placeholder="2"></label>
+        </div>
+        <label class="ap-check"><input type="checkbox" name="back" value="1"><span>I also need a ride back</span></label>
+        <div class="ap-go"><button class="btn dark-btn" type="submit" name="quote" value="1">Get my price</button><button class="btn btn-outline-dark" type="submit">Book this ride</button></div>
+        <p class="ap-fine">Free cancellation up to 2 hours before pickup.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="container">
-      <p class="eyebrow">STRUT2 · Airport transfers</p>
-      <h1>A considered start.<br>A comfortable return.</h1>
-      <p class="hero-copy">Private airport transportation across Massachusetts and New England, with pickup arrangements planned around the details of your journey.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://book.strut2.com/book?quote=1&amp;for=airport" data-book>Request an Airport Quote</a>
-        <a class="btn btn-ghost" href="tel:+12129617894">Call Reservations</a>
+      <div class="ap-split">
+        <figure><img src="assets/chauffeur-service.jpg" alt="Chauffeur opening the rear door of a black sedan for a passenger" width="1170" height="694" loading="lazy"></figure>
+        <div>
+          <h2>From first details to final drop-off.</h2>
+          <ol class="ap-steps">
+            <li><b>Tell us the trip</b><span>Your airport, date, flight or tail number, and how many people and bags.</span></li>
+            <li><b>Get your price by email</b><span>Say yes to the price and we confirm your ride. Pay by card after the ride.</span></li>
+            <li><b>Travel day</b><span>We arrange your chauffeur and agree the pickup spot with you before you travel.</span></li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
+
+  <section class="section section-soft" id="airports">
+    <div class="container">
+      <h2 class="ap-h">Choose your airport.</h2>
+      <p class="ap-sub">Tap one to start your quote. Flying from somewhere else? You can type any airport in the form.</p>
+      <h3>Airline flights</h3><ul class="ap-list"><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=BOS" data-book><b>BOS</b><span>Boston Logan<small>Boston</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=PVD" data-book><b>PVD</b><span>T. F. Green<small>Providence area</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=MHT" data-book><b>MHT</b><span>Manchester-Boston Regional<small>Manchester, NH</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=ORH" data-book><b>ORH</b><span>Worcester Regional<small>Worcester</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=BDL" data-book><b>BDL</b><span>Bradley International<small>Hartford area</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=PSM" data-book><b>PSM</b><span>Portsmouth at Pease<small>Portsmouth, NH</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=PWM" data-book><b>PWM</b><span>Portland Jetport<small>Portland, ME</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=HYA" data-book><b>HYA</b><span>Cape Cod Gateway<small>Hyannis</small></span></a></li></ul>
+      <h3>Private aviation</h3><ul class="ap-list"><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=BED&amp;fly=private" data-book><b>BED</b><span>Hanscom Field<small>Bedford</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=OWD&amp;fly=private" data-book><b>OWD</b><span>Norwood Memorial<small>Norwood</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=BVY&amp;fly=private" data-book><b>BVY</b><span>Beverly Regional<small>Beverly</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=LWM&amp;fly=private" data-book><b>LWM</b><span>Lawrence Municipal<small>North Andover</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=PYM&amp;fly=private" data-book><b>PYM</b><span>Plymouth Municipal<small>Plymouth</small></span></a></li><li><a href="https://book.strut2.com/book?quote=1&amp;for=airport&amp;airport=EWB&amp;fly=private" data-book><b>EWB</b><span>New Bedford Regional<small>New Bedford</small></span></a></li></ul>
+    </div>
+  </section>
+
   <section class="section">
-    <div class="container service-body">
-      <p class="eyebrow dark">Before you travel</p>
-      <h2>Share the details. Plan the pickup.</h2>
-      <p>Provide your airport, airline, flight number, travel date, pickup location, and passenger contact number when requesting your ride. Include passenger and luggage counts so we can discuss a suitable vehicle.</p>
-      <ul>
-        <li><strong>Arrivals:</strong> confirm your meeting point and pickup instructions with STRUT2 before traveling.</li>
-        <li><strong>Departures:</strong> tell us your required airport arrival time and allow for check-in, security, and traffic.</li>
-        <li><strong>Round trips:</strong> include the return date and flight details when arranging both journeys.</li>
-      </ul>
+    <div class="container ap-tips">
+      <article><h3>Landing</h3><p>Send us your airline and flight number. We confirm your meeting point and pickup instructions before you travel.</p></article>
+      <article><h3>Taking off</h3><p>Tell us when you need to be at the airport, and allow for check-in, security and traffic.</p></article>
+      <article id="flight-status"><h3>Check your flight</h3><p>See the latest status on FlightAware. It doesn’t change your booking, so call or text us if your plans change.</p><a href="https://www.flightaware.com/live/findflight/" target="_blank" rel="noopener noreferrer">Check flight status ↗</a></article>
     </div>
   </section>
-  <section class="section section-soft" id="flight-status">
-    <div class="container service-body">
-      <p class="eyebrow dark">Flight status</p>
-      <h2>Check your flight before you travel.</h2>
-      <p>Look up your flight on FlightAware for the latest available status. Confirm the airline, date, and route match your journey.</p>
-      <a class="btn dark-btn" href="https://www.flightaware.com/live/findflight/" target="_blank" rel="noopener noreferrer">Check flight status on FlightAware ↗</a>
-      <p>Opens an external website in a new tab. Checking a flight here does not update your STRUT2 reservation. Contact STRUT2 directly if your plans change.</p>
-    </div>
-  </section>
+
+  <section class="ap-offer"><div class="container"><div><h2>First ride with us? Save 20% on the way back.</h2><p>For first-time riders booking a round trip. If the outbound trip is canceled, the return discount no longer applies. STRUT2 confirms eligibility and pricing.</p></div><a class="btn dark-btn" href="https://book.strut2.com/book?quote=1&amp;offer=return20" data-book>Price a round trip</a></div></section>
+
   <section class="section">
     <div class="container service-body service-faq">
-      <p class="eyebrow dark">Planning your airport ride</p>
-      <h2>A few helpful details.</h2>
-      <details><summary>How far ahead should I book?</summary><p>Please book at least 24 hours before pickup. For shorter notice, contact STRUT2 to check availability and the applicable last-minute booking fee before confirming.</p></details>
-      <details><summary>What is the first-time rider offer?</summary><p>First-time riders booking a round trip receive 20% off the return airport transfer. If the outbound journey is canceled, the return discount no longer applies. Ask STRUT2 to confirm the discounted total when booking.</p></details>
-      <details><summary>What if my flight changes?</summary><p>Notify STRUT2 promptly and confirm revised pickup arrangements. Ask about waiting allowances, additional charges, and cancellation terms when booking.</p></details>
-      <details><summary>Does requesting a quote confirm my ride?</summary><p>No. A quote request starts the conversation. Your ride is confirmed when STRUT2 issues a reservation confirmation.</p></details>
-      <details><summary>Can I request a child seat or other arrangements?</summary><p>Include your requirements when requesting a quote. Availability and any charges must be confirmed before travel.</p></details>
-      <p><a class="btn btn-outline-dark" href="https://book.strut2.com/book?quote=1&amp;for=airport" data-book>Plan my airport transfer</a></p>
+      <h2>Good to know.</h2>
+      <details><summary>Can I cancel?</summary><p>Yes. Airport transfers can be canceled free of charge up to 2 hours before pickup.</p></details>
+      <details><summary>How far ahead should I book?</summary><p>At least 24 hours before pickup if you can. For anything sooner, call or text <a href="tel:+12129617894">(212) 961-7894</a>. We’ll check availability and confirm any last-minute fee before you book.</p></details>
+      <details><summary>What if my flight changes?</summary><p>Call or text us as soon as you know, and we’ll confirm a new pickup plan with you. Ask about waiting allowances when you book.</p></details>
+      <details><summary>Does asking for a price book my ride?</summary><p>No. Your ride is booked when STRUT2 sends you a confirmation.</p></details>
+      <details><summary>Can I request a child seat?</summary><p>Yes. Add it in the notes when you ask for your price. We’ll confirm availability and any charge before you travel.</p></details>
     </div>
   </section>
 </main>

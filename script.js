@@ -195,3 +195,21 @@ if (quoteForm) {
   }
 }
 
+
+// Airport planner: opens the booking form with what was chosen here already filled in.
+const airportPlan = document.querySelector('[data-airport-plan]');
+if (airportPlan) {
+  const date = airportPlan.elements.date;
+  date.min = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+  airportPlan.addEventListener('submit', event => {
+    event.preventDefault();
+    const params = new URLSearchParams(new FormData(airportPlan));
+    if (event.submitter && event.submitter.name) params.set(event.submitter.name, event.submitter.value);
+    const chosen = params.get('airport') || '';
+    if (chosen.startsWith('private-')) { params.set('airport', chosen.slice(8)); params.set('fly', 'private'); }
+    for (const [key, value] of [...params]) if (!value) params.delete(key);
+    const link = document.createElement('a');
+    link.href = `${airportPlan.action}?${params}`; link.setAttribute('data-book', ''); link.hidden = true;
+    document.body.append(link); link.click(); link.remove();
+  });
+}
