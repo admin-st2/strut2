@@ -65,8 +65,8 @@
 }
   </script>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="stylesheet" href="styles.css?v=11">
-  <script defer src="script.js?v=7"></script>
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script defer src="script.js?v=8"></script>
   <noscript><style>
     @media (max-width: 980px) {
       .site-header { position: relative; }
@@ -97,12 +97,24 @@
       </button>
 
       <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav>
-        <a href="#services">Services</a>
+        <details class="nav-services" data-services>
+          <summary>Services</summary>
+          <div class="services-menu">
+            <a href="airport-transfers.html">Airport Transfer</a>
+            <a href="https://liveryhouse-live.onrender.com/book?for=hourly" data-book>Hourly</a>
+            <p>Chartered Services</p>
+            <a class="sub" href="corporate-travel.html">Corporate Travel</a>
+            <a class="sub" href="weddings-anniversaries.html">Weddings &amp; Anniversaries</a>
+            <a class="sub" href="proms-graduations.html">Proms &amp; Graduations</a>
+            <a class="sub" href="night-on-the-town.html">Night on the Town</a>
+            <a class="sub" href="private-events.html">Private Events</a>
+          </div>
+        </details>
         <a href="#fleet">Fleet</a>
         <a href="about.html">About STRUT2</a>
-        <a href="contact.html#reservations">Request a Quote</a>
+        <a href="https://liveryhouse-live.onrender.com/book?quote=1" data-book>Request a Quote</a>
         <a href="contact.html">Contact</a>
-        <a class="btn btn-small btn-light" href="contact.html#reservations">Contact Reservations</a>
+        <a class="btn btn-small btn-light" href="https://liveryhouse-live.onrender.com/book" data-book>Book a Ride</a>
       </nav>
     </div>
   </header>
@@ -116,8 +128,8 @@
         <h1 id="hero-title">Arrive with confidence.</h1>
         <p class="hero-copy">Private transportation built around punctuality, discretion, comfort, and a seamless reservation experience.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:reservations@strut2.com?subject=STRUT2%20Reservation%20Request">Email Reservations</a>
-          <a class="btn btn-primary" href="contact.html#reservations">Request a Quote</a>
+          <a class="btn btn-primary" href="https://liveryhouse-live.onrender.com/book" data-book>Book a Ride</a>
+          <a class="btn btn-primary" href="https://liveryhouse-live.onrender.com/book?quote=1" data-book>Request a Quote</a>
           <a class="btn btn-ghost" href="tel:+12129617894">Call (212) 961-7894</a>
         </div>
         <div class="hero-proof" aria-label="Service highlights">
@@ -147,7 +159,7 @@
       <p class="eyebrow dark">A welcome from STRUT2</p>
       <h2 id="welcome-offer-title">A little more to look forward to.</h2>
       <p>Save <strong>20% on your return airport transfer</strong> when you book a round trip.</p>
-      <a class="btn dark-btn" href="contact.html#reservations" data-offer-claim>Request this offer</a>
+      <a class="btn dark-btn" href="https://liveryhouse-live.onrender.com/book?quote=1&amp;offer=return20" data-book data-offer-claim>Request this offer</a>
       <p class="offer-note">For first-time riders booking a round trip. If the outbound trip is canceled, the return-trip discount no longer applies. STRUT2 will confirm eligibility and pricing.</p>
     </aside>
 
@@ -244,7 +256,7 @@
           <article><h3>A quieter way to travel</h3><p>Space to prepare for a meeting or simply pause between appointments. Tell us your preferences when arranging your ride.</p></article>
           <article><h3>Plans that respect your time</h3><p>Share your meeting schedule, stops, and timing requirements so we can discuss the right transfer or hourly arrangement.</p></article>
           <article><h3>Coordination made personal</h3><p>Booking for an executive or a visiting client? Include the travel coordinator’s contact details and we’ll follow up on the itinerary.</p></article>
-          <a class="btn btn-primary" href="contact.html#reservations" data-executive-inquiry>Arrange executive travel</a>
+          <a class="btn btn-primary" href="https://liveryhouse-live.onrender.com/book?quote=1&amp;for=corporate" data-book data-executive-inquiry>Arrange executive travel</a>
           <a class="corporate-call" href="tel:+12129617894">Prefer to speak? (212) 961-7894</a>
         </div>
       </div>
@@ -319,14 +331,14 @@
   <footer class="site-footer">
     <div class="container footer-cta">
       <p class="eyebrow">Ready when you are</p>
-      <div><h2>Travel well.<br>Arrive ready.</h2><a class="btn btn-primary" href="contact.html#reservations">Request a Quote</a></div>
+      <div><h2>Travel well.<br>Arrive ready.</h2><a class="btn btn-primary" href="https://liveryhouse-live.onrender.com/book?quote=1" data-book>Request a Quote</a></div>
     </div>
     <div class="container footer-main">
       <div class="footer-intro">
         <a class="brand footer-brand" href="#top" aria-label="STRUT2 home"><img class="brand-logo" src="assets/strut2-logo.png" alt="STRUT2 — Transplicity" width="1601" height="1986"><span class="brand-word">STRUT2</span></a>
         <p>Premium chauffeur and private car service across Massachusetts and New England.</p>
       </div>
-      <div class="footer-column"><h3>Explore</h3><a href="about.html">About STRUT2</a><a href="#services">Services</a><a href="#fleet">Fleet</a><a href="contact.html#reservations">Request a Quote</a></div>
+      <div class="footer-column"><h3>Explore</h3><a href="about.html">About STRUT2</a><a href="#services">Services</a><a href="#fleet">Fleet</a><a href="https://liveryhouse-live.onrender.com/book?quote=1" data-book>Request a Quote</a></div>
       <div class="footer-column"><h3>Contact</h3><a href="contact.html">Contact STRUT2</a><a href="tel:+12129617894">(212) 961-7894</a><a href="mailto:marketing@strut2.com">marketing@strut2.com</a><a href="https://g.page/r/CcsS4Hff5FPFEBM/review" target="_blank" rel="noopener noreferrer" aria-label="Leave a Google Review (opens in a new tab)">Leave a Google Review ↗</a><span>Available by reservation</span></div>
     </div>
     <div class="container footer-bottom"><a href="service-policy.html">Booking guidelines</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/sms/">Text messages</a>
@@ -334,6 +346,7 @@
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+  <script defer src="https://liveryhouse-live.onrender.com/book-button.js"></script>
 </body>
 </html>
 

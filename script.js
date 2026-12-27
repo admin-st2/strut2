@@ -35,6 +35,17 @@ if (navToggle && nav) {
   setNavigation(false);
 }
 
+// Services menu: close it on a click elsewhere, on Escape, or once a service is chosen.
+const servicesMenu = document.querySelector('[data-services]');
+if (servicesMenu) {
+  document.addEventListener('click', event => { if (!servicesMenu.contains(event.target)) servicesMenu.open = false; });
+  servicesMenu.addEventListener('focusout', event => { if (event.relatedTarget && !servicesMenu.contains(event.relatedTarget)) servicesMenu.open = false; });
+  servicesMenu.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !servicesMenu.open) return;
+    event.stopPropagation(); servicesMenu.open = false; servicesMenu.querySelector('summary').focus();
+  });
+}
+
 if (quoteForm) {
   quoteForm.querySelector('[data-quote-fields]').disabled = false;
   const result = quoteForm.querySelector('[data-quote-result]');
