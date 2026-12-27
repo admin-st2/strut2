@@ -66,33 +66,21 @@
         <p class="eyebrow">STRUT2 · Airport transfers</p>
         <h1>Your flight has a plan. Now your ride does too.</h1>
         <p class="hero-copy">A private car and chauffeur to or from the airport, across Massachusetts and New England.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="https://book.strut2.com/book?quote=1&amp;for=airport" data-plan>Plan my airport transfer</a></div>
         <p class="ap-soon">Need a ride soon? <a href="tel:+12129617894">Call</a> or <a href="sms:+12129617894">text</a> (212) 961-7894.</p>
       </div>
-      <form class="ap-plan" data-airport-plan action="https://book.strut2.com/book" method="get">
-        <h2>Plan my airport trip</h2>
-        <input type="hidden" name="for" value="airport">
-        <fieldset class="ap-dir"><legend class="sr">Direction</legend>
-          <label><input type="radio" name="dir" value="to" checked><span>To the airport</span></label>
-          <label><input type="radio" name="dir" value="from"><span>From the airport</span></label>
-        </fieldset>
-        <label>Airport<select name="airport"><optgroup label="Airline flights"><option value="BOS">Boston Logan (BOS)</option><option value="PVD">T. F. Green (PVD)</option><option value="MHT">Manchester-Boston Regional (MHT)</option><option value="ORH">Worcester Regional (ORH)</option><option value="BDL">Bradley International (BDL)</option><option value="PSM">Portsmouth at Pease (PSM)</option><option value="PWM">Portland Jetport (PWM)</option><option value="HYA">Cape Cod Gateway (HYA)</option></optgroup><optgroup label="Private aviation"><option value="private-BOS">Boston Logan (BOS)</option><option value="private-BED">Hanscom Field (BED)</option><option value="private-OWD">Norwood Memorial (OWD)</option><option value="private-BVY">Beverly Regional (BVY)</option><option value="private-LWM">Lawrence Municipal (LWM)</option><option value="private-PYM">Plymouth Municipal (PYM)</option><option value="private-EWB">New Bedford Regional (EWB)</option></optgroup><option value="">Another airport</option></select></label>
-        <div class="ap-two">
-          <label>Date<input type="date" name="date"></label>
-          <label>Passengers<input type="number" name="passengers" min="1" max="60" inputmode="numeric" placeholder="2"></label>
-        </div>
-        <label class="ap-check"><input type="checkbox" name="back" value="1"><span>I also need a ride back</span></label>
-        <div class="ap-go"><button class="btn dark-btn" type="submit" name="quote" value="1">Get my price</button><button class="btn btn-outline-dark" type="submit">Book this ride</button></div>
-        <p class="ap-fine">Free cancellation up to 2 hours before pickup.</p>
-      </form>
+      <figure class="ap-photo"><img src="assets/chauffeur-service.jpg" alt="Chauffeur opening the rear door of a black sedan for a passenger" width="1170" height="694"></figure>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="ap-split">
-        <figure><img src="assets/chauffeur-service.jpg" alt="Chauffeur opening the rear door of a black sedan for a passenger" width="1170" height="694" loading="lazy"></figure>
+      <div class="ap-split ap-how">
         <div>
           <h2>From first details to final drop-off.</h2>
+          <p class="ap-sub"><a href="https://book.strut2.com/book?quote=1&amp;for=airport" data-plan>Plan my airport transfer</a></p>
+        </div>
+        <div>
           <ol class="ap-steps">
             <li><b>Tell us the trip</b><span>Your airport, date, flight or tail number, and how many people and bags.</span></li>
             <li><b>Get your price by email</b><span>Say yes to the price and we confirm your ride. Pay by card after the ride.</span></li>
@@ -133,6 +121,24 @@
     </div>
   </section>
 </main>
+<dialog class="ap-dialog" id="plan-dialog" aria-labelledby="plan-title">
+  <form class="ap-plan" data-airport-plan action="https://book.strut2.com/book" method="get">
+    <div class="ap-top"><h2 id="plan-title">Plan my airport transfer</h2><button type="button" class="ap-x" data-plan-close aria-label="Close">×</button></div>
+    <input type="hidden" name="for" value="airport">
+    <fieldset class="ap-dir"><legend class="sr">Direction</legend>
+      <label><input type="radio" name="dir" value="to" checked><span>To the airport</span></label>
+      <label><input type="radio" name="dir" value="from"><span>From the airport</span></label>
+    </fieldset>
+    <label>Airport<select name="airport"><optgroup label="Airline flights"><option value="BOS">Boston Logan (BOS)</option><option value="PVD">T. F. Green (PVD)</option><option value="MHT">Manchester-Boston Regional (MHT)</option><option value="ORH">Worcester Regional (ORH)</option><option value="BDL">Bradley International (BDL)</option><option value="PSM">Portsmouth at Pease (PSM)</option><option value="PWM">Portland Jetport (PWM)</option><option value="HYA">Cape Cod Gateway (HYA)</option></optgroup><optgroup label="Private aviation"><option value="private-BOS">Boston Logan (BOS)</option><option value="private-BED">Hanscom Field (BED)</option><option value="private-OWD">Norwood Memorial (OWD)</option><option value="private-BVY">Beverly Regional (BVY)</option><option value="private-LWM">Lawrence Municipal (LWM)</option><option value="private-PYM">Plymouth Municipal (PYM)</option><option value="private-EWB">New Bedford Regional (EWB)</option></optgroup><option value="">Another airport</option></select></label>
+    <div class="ap-two">
+      <label>Date<input type="date" name="date"></label>
+      <label>Passengers<input type="number" name="passengers" min="1" max="60" inputmode="numeric" placeholder="2"></label>
+    </div>
+    <label class="ap-check"><input type="checkbox" name="back" value="1"><span>I also need a ride back</span></label>
+    <div class="ap-go"><button class="btn dark-btn" type="submit" name="quote" value="1">Get my price</button><button class="btn btn-outline-dark" type="submit">Book this ride</button></div>
+    <p class="ap-fine">Free cancellation up to 2 hours before pickup.</p>
+  </form>
+</dialog>
 <footer class="site-footer">
     <div class="container footer-cta">
       <p class="eyebrow">Ready when you are</p>

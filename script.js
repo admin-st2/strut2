@@ -200,6 +200,14 @@ if (quoteForm) {
 const airportPlan = document.querySelector('[data-airport-plan]');
 if (airportPlan) {
   const date = airportPlan.elements.date;
+  const planner = airportPlan.closest('dialog');
+  const openPlan = event => { if (event) event.preventDefault(); if (!planner.open) planner.showModal(); };
+  const fromLink = () => { if (location.hash === '#plan') openPlan(); };
+  document.querySelectorAll('[data-plan]').forEach(link => link.addEventListener('click', openPlan));
+  planner.querySelector('[data-plan-close]').addEventListener('click', () => planner.close());
+  planner.addEventListener('click', event => { if (event.target === planner) planner.close(); });
+  planner.addEventListener('close', () => { if (location.hash === '#plan') history.replaceState(null, '', location.pathname); });
+  window.addEventListener('hashchange', fromLink); fromLink();
   date.min = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
   airportPlan.addEventListener('submit', event => {
     event.preventDefault();
@@ -210,6 +218,6 @@ if (airportPlan) {
     for (const [key, value] of [...params]) if (!value) params.delete(key);
     const link = document.createElement('a');
     link.href = `${airportPlan.action}?${params}`; link.setAttribute('data-book', ''); link.hidden = true;
-    document.body.append(link); link.click(); link.remove();
+    planner.close(); document.body.append(link); link.click(); link.remove();
   });
 }
